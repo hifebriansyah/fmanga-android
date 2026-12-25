@@ -34,7 +34,7 @@ All code is in `src/id/febri/fmanga/`.
 ./build_apk.sh
 ```
 
-It makes `fmanga.apk`. The script expects this project in `/var/www/f-manga-native` and the Android SDK in `/opt/android-sdk` (platform 34,
-build tools 34.0.0), so change `PROJ` and `SDK` at the top to build elsewhere. The signing key is a debug key in `~/.android/`
+It makes `fmanga.apk`. The script expects the Android SDK in `/opt/android-sdk` (platform 34,
+build tools 34.0.0), so change `SDK` at the top if it is elsewhere. The signing key is a debug key in `~/.android/`
 (`sumidoku-debug.keystore`, from the app's old name), made on the first build. Keep it: Android refuses an update signed with another key.
 APK files are not in git.
