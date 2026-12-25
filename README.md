@@ -1,6 +1,6 @@
 # fmanga for Android
 
-The native Android app (named **FM** on the phone) of [fmanga](../fmanga), the manga server on the home network. Plain Java and Android
+The native Android app (named **FM** on the phone) of [fmanga](../fmanga-web), the manga server on the home network. Plain Java and Android
 views, with no libraries and no Gradle. It runs on Android 7.0 (API 24) and later.
 
 ## What it does
@@ -12,7 +12,7 @@ views, with no libraries and no Gradle. It runs on Android 7.0 (API 24) and late
 
 ## Server address
 
-The app starts with `http://192.168.0.42:3001`, where [fmanga](../fmanga) runs. You can change it in the app; the default is `DEFAULT_URL` in
+The app starts with `http://192.168.0.42:3001`, where [fmanga](../fmanga-web) runs. You can change it in the app; the default is `DEFAULT_URL` in
 `ApiClient.java`. The phone must be on the home network, and the connection is plain HTTP.
 
 ## Files
