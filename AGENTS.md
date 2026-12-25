@@ -4,7 +4,7 @@ This is the Android app of fmanga. **It also has a website and an iOS version. W
 
 | Folder | What it is | Repo |
 |---|---|---|
-| `../fmanga` | website (the fmanga web page and server) | https://github.com/hifebriansyah/fmanga-web |
+| `../fmanga-web` | website (the fmanga web page and server) | https://github.com/hifebriansyah/fmanga-web |
 | `../fmanga-ios` | iOS app (Swift, SwiftUI) | https://github.com/hifebriansyah/fmanga-ios |
 
 - Nothing is shared by code: each project has its own copy, so every change has to be made by hand in each one.
