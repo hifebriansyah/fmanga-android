@@ -34,7 +34,7 @@ import java.util.concurrent.Executors;
 public class ApiClient {
     public static final String PREFS = "sumidoku_native_prefs";
     public static final String KEY_URL = "server_url";
-    public static final String DEFAULT_URL = "http://192.168.0.42:3000";
+    public static final String DEFAULT_URL = "http://192.168.0.42:3001";
 
     public static final ExecutorService EXEC = Executors.newCachedThreadPool();
     public static final ExecutorService SEARCH_EXEC = Executors.newFixedThreadPool(6);

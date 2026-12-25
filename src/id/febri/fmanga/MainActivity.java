@@ -249,8 +249,7 @@ public class MainActivity extends Activity {
                 } catch (Exception ignored) {}
 
                 try {
-                    String diskUrl = base.replace(":3000", ":3002") + "/api/disk";
-                    JSONObject disk = new JSONObject(ApiClient.request("GET", diskUrl, null));
+                    JSONObject disk = new JSONObject(ApiClient.request("GET", base + "/api/disk", null));
                     int pct = disk.optInt("freePercent", 0);
                     double freeGB = disk.optDouble("freeBytes", 0) / (1024.0 * 1024.0 * 1024.0);
                     double totGB = disk.optDouble("totalBytes", 0) / (1024.0 * 1024.0 * 1024.0);
